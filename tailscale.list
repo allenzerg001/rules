@@ -1,0 +1,23 @@
+# ================= Tailscale 进程级分流（推荐，需系统支持 PROCESS-NAME） =================
+# Windows
+PROCESS-NAME,tailscaled.exe
+PROCESS-NAME,tailscale.exe
+# macOS / Linux
+PROCESS-NAME,tailscaled
+PROCESS-NAME,tailscale
+PROCESS-NAME,IPNExtension  # macOS App Store 版本的 Tailscale 独立拓展进程
+
+# ================= Tailscale 专属端口与握手 =================
+# Tailscale WireGuard 默认固定通信端口
+DST-PORT,41641
+
+# ================= Tailscale 官方域名与 MagicDNS =================
+# MagicDNS 设备域名与 Tailscale Funnel / HTTPS 证书域名
+DOMAIN-SUFFIX,ts.net
+# Tailscale 协调服务器与 DERP 中继节点域名
+DOMAIN-SUFFIX,tailscale.com
+DOMAIN-SUFFIX,tailscale.io
+# 部分 DERP/控制面解析域名
+DOMAIN,controlplane.tailscale.com
+DOMAIN,log.tailscale.io
+DOMAIN-KEYWORD,derp
