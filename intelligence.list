@@ -13,6 +13,9 @@ DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN,cdn.oaistatic.com
 
+# Grok
+DOMAIN-SUFFIX,grok.ai
+DOMAIN-SUFFIX,grok.com
 
 # Muse / Meta AI
 DOMAIN-SUFFIX,meta.ai
